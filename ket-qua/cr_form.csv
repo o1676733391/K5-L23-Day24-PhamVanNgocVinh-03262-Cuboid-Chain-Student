@@ -1,0 +1,4 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR-01,R-DAY-01,s01f17,Đáy cuboid bám mặt đất ±0.30 m,"Nêu rõ hạ nguyên hộp ở góc Side, không kéo riêng cạnh đáy",Phát hiện cờ E2 khi chạy checks.py trên r1_L1_K2.csv,da_duyet,03262
+CR-02,R-OVERLAP-01,s02f08,Chưa có luật kiểm trùng tâm,Thêm luật rule_overlap khi 2 tâm < 0.6 m,Tránh box trùng lặp khi nhiều người sửa,da_duyet,03262
+CR-03,R-ASPECT-01,s03f31,"Chỉ kiểm biên (l,w,h)",Thêm luật rule_aspect kiểm l > w cho xe ô tô/bus/truck,Ngăn lỗi xoay nhầm 90 độ trục dài/rộng,da_duyet,03262

@@ -1,0 +1,7 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+r1,L1,s01f53,b7,Car,TA,TB,K1,E3,nhe,khong,prelabel,Cờ từ R_SIZE trên s01f53
+r1,L1,s01f53,b8,Car,TA,TB,K1,E3,nhe,khong,prelabel,Cờ từ R_SIZE trên s01f53
+r1,L1,s01f53,b9,Car,TA,TB,K1,E3,nhe,khong,prelabel,Cờ từ R_SIZE trên s01f53
+r1,L1,s01f53,b12,Car,TA,TB,K1,E3,nhe,khong,prelabel,Cờ từ R_SIZE trên s01f53
+r1,L1,s01f53,b15,Car,TA,TB,K1,E6,nhe,khong,prelabel,Cờ từ R_OVERLAP trên s01f53
+r1,L1,s03f31,b3,Car,TA,TB,K1,E3,nhe,khong,prelabel,Cờ từ R_SIZE trên s03f31
